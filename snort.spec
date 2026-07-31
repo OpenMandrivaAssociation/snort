@@ -2,8 +2,8 @@
 
 Summary:        An Intrusion Detection System (IDS)
 Name:           snort
-Version:        3.1.66.0
-Release:        2
+Version:        3.12.2.0
+Release:        1
 License:        GPLv2+
 Group:          Networking/Other
 Url:            https://www.snort.org/
@@ -18,7 +18,7 @@ Source100:	%{name}.rpmlintrc
 #Patch0:         snort-lib64.diff
 # (oe) http://www.inliniac.net/files/
 #Patch2:         snort-2.9.7.6-plugins_fix.diff
-Patch3:          add-missing-include-omv.patch
+# dropped (no longer applies): Patch3:          add-missing-include-omv.patch
 BuildRequires:  cmake
 BuildRequires:  bison
 BuildRequires:  chrpath
@@ -81,7 +81,7 @@ Requires:       snort = %{version}-%{release}
 This package includes the development files for %{name}.
 
 %prep
-%autosetup -n %{oname}-%{version} -p1
+%autosetup -n snort3-3.12.2.0 -p1
 
 # fix pid file path
 /bin/echo "#define _PATH_VARRUN \"%{_var}/run/%{name}\"" >> acconfig.h

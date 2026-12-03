@@ -20,6 +20,7 @@ Source100:	%{name}.rpmlintrc
 #Patch2:         snort-2.9.7.6-plugins_fix.diff
 # dropped (no longer applies): Patch3:          add-missing-include-omv.patch
 BuildRequires:  cmake
+BuildRequires:  make
 BuildRequires:  bison
 BuildRequires:  chrpath
 BuildRequires:  flex

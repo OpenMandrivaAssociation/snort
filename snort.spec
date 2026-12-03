@@ -23,7 +23,6 @@ BuildRequires:  cmake
 BuildRequires:  bison
 BuildRequires:  chrpath
 BuildRequires:  flex
-BuildRequires:  latex2html
 BuildRequires:  texinfo
 BuildRequires:  daq-devel
 BuildRequires:  dnet-devel

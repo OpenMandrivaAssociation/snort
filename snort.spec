@@ -107,6 +107,7 @@ cp -a %{SOURCE6} .
 %{_bindir}/u2boat
 %{_bindir}/u2spewfoo
 %{_bindir}/appid_detector_builder.sh
+%{_bindir}/show_flows
 %{_prefix}/etc/snort
 
 

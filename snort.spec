@@ -19,6 +19,8 @@ Source100:	%{name}.rpmlintrc
 # (oe) http://www.inliniac.net/files/
 #Patch2:         snort-2.9.7.6-plugins_fix.diff
 # dropped (no longer applies): Patch3:          add-missing-include-omv.patch
+# OpenSSL 4 returns const names and strings from the certificate accessors.
+Patch0:         snort-3.12.2.0-openssl4-const.patch
 BuildRequires:  cmake
 BuildRequires:  make
 BuildRequires:  bison
